@@ -11,7 +11,7 @@
 A mobile-first Progressive Web App being built around **adaptive training, measurable progression, motivation and social competition**.
 
 ![Repository](https://img.shields.io/badge/Source-Private-6e7681?style=flat-square&logo=github)
-![Status](https://img.shields.io/badge/Phase_2A.1-Complete-2f81f7?style=flat-square)
+![Status](https://img.shields.io/badge/Phase_2B-Complete-2f81f7?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Mobile_First-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Web](https://img.shields.io/badge/Android_%26_iOS-Installable-2f81f7?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -35,13 +35,21 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 2A.2
+## Current Build — Phase 2B
 
 ![LevelRep Phase 2A.1 mobile UI showcase](https://raw.githubusercontent.com/Baitermin/LevelRep-Showcase/Master/assets/phase-2a-exercise-media.svg)
 
-> This public-safe composition reflects implemented Exercise Library, Exercise Detail and Train foundation screens. It contains no private backend data or production source code.
+> This illustration shows the Phase 2A.1 Exercise Library, Exercise Detail, and Train screens.
 
-**Phase 1 through Phase 2A.2 are complete.** LevelRep now has a real exercise and workout-data foundation backed by Supabase. Phase 2B—the workout template builder—is next.
+**Phase 1 through Phase 2B are implemented.** The next milestone is the active workout logger in Phase 2C.
+
+### Workout Template Builder
+
+- Create, edit, duplicate, and delete reusable workout templates.
+- Pick exercises from the Exercise Library using search and muscle or equipment filters.
+- Set sets, rep ranges, rest, and the targets supported by each movement.
+- Reorder exercises by dragging or using Move Up and Move Down. Group adjacent exercises into supersets.
+- Resume offline drafts and sync template changes when the connection returns.
 
 ### Exercise & workout foundation
 
@@ -104,7 +112,7 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **248 automated tests passing through the private-beta movement-preview increment**
+- **291 automated tests passing through the workout-template builder increment**
 
 ---
 
@@ -112,11 +120,10 @@ The full production repository is private while the app is actively developed. T
 
 ### Workout Core
 
-Phase 2A established the exercise catalog and normalized workout database. Phase 2B will add the first workout-building interaction.
+Phase 2A established the exercise catalog and Phase 2B added reusable workout templates. Active logging and workout history are upcoming.
 
 Planned core capabilities include:
 
-- Workout template builder
 - Manual workout creation
 - Planned vs. actual performance
 - Warm-up and working sets
@@ -184,8 +191,8 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2A** | Exercise catalog & workout data foundation | ✅ Complete |
 | **2A.1** | Exercise media & movement-reference previews | ✅ Complete |
 | **2A.2** | Private-beta movement previews with static fallback | ✅ Complete |
-| **2B** | Workout template builder | 🔵 Next |
-| **2C** | Active workout logger | ⬜ Planned |
+| **2B** | Workout template builder | ✅ Complete |
+| **2C** | Active workout logger | 🔵 Next |
 | **2D** | History, PRs & progression | ⬜ Planned |
 | **3** | Adaptive training engine & AI provider layer | ⬜ Planned |
 | **4** | XP, levels, achievements & streaks | ⬜ Planned |
@@ -285,7 +292,8 @@ Phase 1    ████████████████████  COMPLET
 Phase 2A   ████████████████████  COMPLETE
 Phase 2A.1 ████████████████████  COMPLETE
 Phase 2A.2 ████████████████████  COMPLETE
-Phase 2B   ░░░░░░░░░░░░░░░░░░░░  NEXT
+Phase 2B   ████████████████████  COMPLETE
+Phase 2C   ░░░░░░░░░░░░░░░░░░░░  NEXT
 Phase 3  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 4  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
