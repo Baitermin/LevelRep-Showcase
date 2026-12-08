@@ -11,7 +11,7 @@
 A mobile-first Progressive Web App being built around **adaptive training, measurable progression, motivation and social competition**.
 
 ![Repository](https://img.shields.io/badge/Source-Private-6e7681?style=flat-square&logo=github)
-![Status](https://img.shields.io/badge/Phase_2D-In_Progress-2f81f7?style=flat-square)
+![Status](https://img.shields.io/badge/Phase_2D-Implemented-2f81f7?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Mobile_First-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Web](https://img.shields.io/badge/Android_%26_iOS-Installable-2f81f7?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -41,12 +41,15 @@ The full production repository is private while the app is actively developed. T
 
 > This illustration shows the Phase 2A.1 Exercise Library, Exercise Detail, and Train screens.
 
-**Phase 2D is in progress.** Workout history is available under Train. Phase 2C active workout logging passed automated and live database checks. Acceptance testing on the installed Pixel PWA is pending.
+**Phase 2D is implemented.** Workout history, exercise records, and progression suggestions are available under Train. Automated and live database checks passed. Acceptance testing on the installed Pixel PWA is pending.
 
 ### Workout History
 
 - Browse completed workouts by date and open each session to review recorded sets and original targets.
 - Review locally completed workouts before sync and reopen downloaded workout details offline.
+- See working-set counts and external-load volume from actual results.
+- Open exercise progress to compare rep records at the same load and review estimated strength over time.
+- Get next-session suggestions based on logged reps and effort, with the original workout targets preserved.
 
 ### Active Workout Logger
 
@@ -124,7 +127,7 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **305 automated tests passing through the first workout history milestone**
+- **312 automated tests passing through the Phase 2D progress milestone**
 
 ---
 
@@ -132,15 +135,12 @@ The full production repository is private while the app is actively developed. T
 
 ### Workout Core
 
-Phase 2A established the exercise catalog, Phase 2B added reusable workout templates, and Phase 2C added active logging. Phase 2D starts with workout history. Personal records and progression are upcoming.
+Phase 2A established the exercise catalog, Phase 2B added reusable workout templates, and Phase 2C added active logging. Phase 2D adds workout history, personal records, and basic progression.
 
 Planned core capabilities include:
 
 - Manual workout creation
 - Exercise substitutions and skipped sets
-- Personal-record detection
-- Estimated strength metrics
-- Basic progress analytics
 
 A major design principle is that planned and performed data remain distinct. For example:
 
@@ -200,7 +200,7 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2A.2** | Private-beta movement previews with static fallback | ✅ Complete |
 | **2B** | Workout template builder | ✅ Complete |
 | **2C** | Active workout logger | Implemented · device QA pending |
-| **2D** | History, PRs & progression | 🔵 In progress · history available |
+| **2D** | History, PRs & progression | Implemented · device QA pending |
 | **3** | Adaptive training engine & AI provider layer | ⬜ Planned |
 | **4** | XP, levels, achievements & streaks | ⬜ Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
@@ -301,7 +301,7 @@ Phase 2A.1 ████████████████████  COMPLET
 Phase 2A.2 ████████████████████  COMPLETE
 Phase 2B   ████████████████████  COMPLETE
 Phase 2C   IMPLEMENTED · DEVICE QA PENDING
-Phase 2D   IN PROGRESS · HISTORY AVAILABLE
+Phase 2D   IMPLEMENTED · DEVICE QA PENDING
 Phase 3  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 4  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
