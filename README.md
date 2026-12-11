@@ -35,7 +35,14 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 4.1B.1 Active Workout Polish
+## Current Build — Phase 4.1C and 4.1D
+
+- Train and My Templates offer direct workout starts. Smart Planner supports separate daily durations, editable generated workouts, and opens the approved workout or calendar automatically.
+- The interactive month calendar shows daily plans and completed workouts. Eligible planned sessions can be moved while retaining the original slot.
+- Home shows recent workouts. Profile links to statistics, history, calendar and settings. Progression is read-only and Achievements groups unlocked and locked badges.
+- Google Calendar availability has a separate OAuth proposal.
+
+### Phase 4.1B.1 Active Workout Polish
 
 - Installed app updates are checked at launch, on resume, on reconnect and every 15 minutes while visible. An active workout delays activation. Profile shows the running build and manual update controls.
 
@@ -153,7 +160,8 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **345 automated tests passing across 74 test files**
+- **349 automated tests passing across 75 test files**
+- Four Supabase regression suites passed for plans, workout completion, settings and gamification.
 - Chromium upgrade checks preserved the offline workout queue and device settings and deferred automatic reload during a paused workout.
 - Workout settings ownership, previous-set lookup, review notes and idempotent rewards verified on Supabase
 - Early completion with a bodyweight set and duplicate replay verified on Supabase
@@ -236,7 +244,9 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **4.1A** | Workout completion and interrupted-sync recovery | Implemented · device QA pending |
 | **4.1B** | Active workout, previous sets, rest timer, workout settings and save review | Implemented · device QA pending |
 | **4.1B.1** | Workout pause and resume, time wheels, keyboard-aware rest bar and warm-up rows | Implemented · device QA pending |
-| **4.1C–E** | Training and planner UX, dashboard and final QA | Planned |
+| **4.1C** | Train, templates, exercise library and Smart Planner UX | Implemented · device QA pending |
+| **4.1D** | Month calendar, Profile, settings, statistics and achievements | Implemented · device QA pending |
+| **4.1D.1–E** | Google Calendar connection and final QA | Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
 
@@ -340,6 +350,8 @@ Phase 3    IMPLEMENTED · DEVICE QA PENDING
 Phase 4    IMPLEMENTED · DEVICE QA PENDING
 Phase 4.1B IMPLEMENTED · DEVICE QA PENDING
 Phase 4.1B.1 IMPLEMENTED · DEVICE QA PENDING
+Phase 4.1C IMPLEMENTED · DEVICE QA PENDING
+Phase 4.1D IMPLEMENTED · DEVICE QA PENDING
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 ```
