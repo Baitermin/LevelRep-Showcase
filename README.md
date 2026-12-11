@@ -35,7 +35,11 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 4.1B Active Workout
+## Current Build — Phase 4.1B.1 Active Workout Polish
+
+- Resume shows the workout name, elapsed time, set count and paused status. Workout Menu can pause, resume, minimize or cancel after confirmation.
+- A shared time wheel sets rest and review duration. The rest bar follows the visible viewport when the keyboard opens on supported browsers.
+- Warm-ups preserve planned working sets. Save Workout supports editing the name, notes and duration before the rewards receipt.
 
 - Workout completion stays accessible while sync is pending. Interrupted uploads can be retried from Train or the workout receipt.
 - The server still validates workout sets and awards each eligible reward once.
@@ -147,7 +151,7 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **335 automated tests passing across 72 test files**
+- **343 automated tests passing across 74 test files**
 - Workout settings ownership, previous-set lookup, review notes and idempotent rewards verified on Supabase
 - Early completion with a bodyweight set and duplicate replay verified on Supabase
 - Phase 4 migration, concurrent workout replay, delayed weekly credit and owner isolation verified on Supabase
@@ -228,6 +232,7 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **4** | XP history, levels, titles, achievements, weekly streaks & workout rewards | Implemented · device QA pending |
 | **4.1A** | Workout completion and interrupted-sync recovery | Implemented · device QA pending |
 | **4.1B** | Active workout, previous sets, rest timer, workout settings and save review | Implemented · device QA pending |
+| **4.1B.1** | Workout pause and resume, time wheels, keyboard-aware rest bar and warm-up rows | Implemented · device QA pending |
 | **4.1C–E** | Training and planner UX, dashboard and final QA | Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
@@ -331,6 +336,7 @@ Phase 2D   IMPLEMENTED · DEVICE QA PENDING
 Phase 3    IMPLEMENTED · DEVICE QA PENDING
 Phase 4    IMPLEMENTED · DEVICE QA PENDING
 Phase 4.1B IMPLEMENTED · DEVICE QA PENDING
+Phase 4.1B.1 IMPLEMENTED · DEVICE QA PENDING
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 ```
