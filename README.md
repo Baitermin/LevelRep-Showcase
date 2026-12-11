@@ -35,7 +35,12 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 4 Gamification
+## Current Build — Phase 4.1A Workout Stability
+
+- Workout completion stays accessible while sync is pending. Interrupted uploads can be retried from Train or the workout receipt.
+- The server still validates workout sets and awards each eligible reward once.
+
+### Phase 4 Gamification
 
 - Server-confirmed workout and PR rewards, with an itemized XP history and a curved level system.
 - 28 achievements with rarity, unlock dates, progress and filters. Choose any unlocked cosmetic title in Profile.
@@ -142,7 +147,8 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **329 automated tests passing across 70 test files**
+- **333 automated tests passing across 71 test files**
+- Early completion with a bodyweight set and duplicate replay verified on Supabase
 - Phase 4 migration, concurrent workout replay, delayed weekly credit and owner isolation verified on Supabase
 
 ---
@@ -219,6 +225,8 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2D** | History, PRs & progression | Implemented · device QA pending |
 | **3** | Smart Planner, missed-workout moves, readiness, deload, supersets & optional AI-assisted variations | Implemented · device QA pending |
 | **4** | XP history, levels, titles, achievements, weekly streaks & workout rewards | Implemented · device QA pending |
+| **4.1A** | Workout completion and interrupted-sync recovery | Implemented · device QA pending |
+| **4.1B–E** | Workout logging, training and planner UX, dashboard and final QA | Awaiting design approval |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
 
