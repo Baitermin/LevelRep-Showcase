@@ -11,7 +11,7 @@
 A mobile-first Progressive Web App being built around **adaptive training, measurable progression, motivation and social competition**.
 
 ![Repository](https://img.shields.io/badge/Source-Private-6e7681?style=flat-square&logo=github)
-![Status](https://img.shields.io/badge/Phase_3-Smart_Planner_Beta-2f81f7?style=flat-square)
+![Status](https://img.shields.io/badge/Phase_4-Gamification_Beta-2f81f7?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Mobile_First-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Web](https://img.shields.io/badge/Android_%26_iOS-Installable-2f81f7?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -35,7 +35,14 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 3 Smart Planner
+## Current Build — Phase 4 Gamification
+
+- Server-confirmed workout and PR rewards, with an itemized XP history and a curved level system.
+- 28 achievements with rarity, unlock dates, progress and filters. Choose any unlocked cosmetic title in Profile.
+- Weekly streaks follow approved training plans, including deload weeks. Late offline sync credits the actual training week.
+- Workout Complete shows confirmed XP, new records, unlocked achievements and level progression. Offline workouts show pending confirmation.
+
+### Phase 3 Smart Planner
 
 - **Train Today** uses the current date. **Plan My Week** lets you choose days and set a separate time limit for each session.
 - The planner uses saved goals, equipment and recent training, and can reuse the schedule from the last approved weekly plan.
@@ -135,7 +142,8 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **325 automated tests passing through Phase 3 Smart Planner**
+- **329 automated tests passing across 70 test files**
+- Phase 4 migration, concurrent workout replay, delayed weekly credit and owner isolation verified on Supabase
 
 ---
 
@@ -210,7 +218,7 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2C** | Active workout logger | Implemented · device QA pending |
 | **2D** | History, PRs & progression | Implemented · device QA pending |
 | **3** | Smart Planner, missed-workout moves, readiness, deload, supersets & optional AI-assisted variations | Implemented · device QA pending |
-| **4** | XP, levels, achievements & streaks | ⬜ Planned |
+| **4** | XP history, levels, titles, achievements, weekly streaks & workout rewards | Implemented · device QA pending |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
 
@@ -311,7 +319,7 @@ Phase 2B   ████████████████████  COMPLET
 Phase 2C   IMPLEMENTED · DEVICE QA PENDING
 Phase 2D   IMPLEMENTED · DEVICE QA PENDING
 Phase 3    IMPLEMENTED · DEVICE QA PENDING
-Phase 4  ░░░░░░░░░░░░░░░░░░░░  PLANNED
+Phase 4    IMPLEMENTED · DEVICE QA PENDING
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 ```
