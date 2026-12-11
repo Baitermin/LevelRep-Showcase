@@ -35,7 +35,7 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 4.1A Workout Stability
+## Current Build — Phase 4.1B Active Workout
 
 - Workout completion stays accessible while sync is pending. Interrupted uploads can be retried from Train or the workout receipt.
 - The server still validates workout sets and awards each eligible reward once.
@@ -73,10 +73,10 @@ The full production repository is private while the app is actively developed. T
 
 ### Active Workout Logger
 
-- Start a workout from a saved template and see planned targets, your last working set, and the next exercise.
-- Enter your results and let LevelRep log each valid set automatically. Expand a set to correct it, with changes saved as you type.
-- Pause, resume, or stop the rest timer between sets.
-- Resume an active workout after reopening the app, even offline. Finish queues the whole workout for sync if the device has no connection.
+- Start empty or from a saved template. See all exercises and planned sets in one list with previous actuals and tracking-specific inputs.
+- Suggestions and edits are saved locally. Check a set to complete it. Exercise actions, set types and details stay in the workout.
+- Adjust, pause, resume or skip the compact rest timer. Supersets share the interval.
+- Resume the workout offline. Finish opens a review, and Save queues one completion with optional notes before opening the rewards receipt.
 
 ### Workout Template Builder
 
@@ -147,7 +147,8 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **333 automated tests passing across 71 test files**
+- **335 automated tests passing across 72 test files**
+- Workout settings ownership, previous-set lookup, review notes and idempotent rewards verified on Supabase
 - Early completion with a bodyweight set and duplicate replay verified on Supabase
 - Phase 4 migration, concurrent workout replay, delayed weekly credit and owner isolation verified on Supabase
 
@@ -226,7 +227,8 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **3** | Smart Planner, missed-workout moves, readiness, deload, supersets & optional AI-assisted variations | Implemented · device QA pending |
 | **4** | XP history, levels, titles, achievements, weekly streaks & workout rewards | Implemented · device QA pending |
 | **4.1A** | Workout completion and interrupted-sync recovery | Implemented · device QA pending |
-| **4.1B–E** | Workout logging, training and planner UX, dashboard and final QA | Awaiting design approval |
+| **4.1B** | Active workout, previous sets, rest timer, workout settings and save review | Implemented · device QA pending |
+| **4.1C–E** | Training and planner UX, dashboard and final QA | Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
 
@@ -328,6 +330,7 @@ Phase 2C   IMPLEMENTED · DEVICE QA PENDING
 Phase 2D   IMPLEMENTED · DEVICE QA PENDING
 Phase 3    IMPLEMENTED · DEVICE QA PENDING
 Phase 4    IMPLEMENTED · DEVICE QA PENDING
+Phase 4.1B IMPLEMENTED · DEVICE QA PENDING
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 ```
