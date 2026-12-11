@@ -37,6 +37,8 @@ The full production repository is private while the app is actively developed. T
 
 ## Current Build — Phase 4.1B.1 Active Workout Polish
 
+- Installed app updates are checked at launch, on resume, on reconnect and every 15 minutes while visible. An active workout delays activation. Profile shows the running build and manual update controls.
+
 - Resume shows the workout name, elapsed time, set count and paused status. Workout Menu can pause, resume, minimize or cancel after confirmation.
 - A shared time wheel sets rest and review duration. The rest bar follows the visible viewport when the keyboard opens on supported browsers.
 - Warm-ups preserve planned working sets. Save Workout supports editing the name, notes and duration before the rewards receipt.
@@ -151,7 +153,8 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **343 automated tests passing across 74 test files**
+- **345 automated tests passing across 74 test files**
+- Chromium upgrade checks preserved the offline workout queue and device settings and deferred automatic reload during a paused workout.
 - Workout settings ownership, previous-set lookup, review notes and idempotent rewards verified on Supabase
 - Early completion with a bodyweight set and duplicate replay verified on Supabase
 - Phase 4 migration, concurrent workout replay, delayed weekly credit and owner isolation verified on Supabase
