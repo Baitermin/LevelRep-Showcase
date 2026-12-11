@@ -40,6 +40,9 @@ The full production repository is private while the app is actively developed. T
 - **Train Today** uses the current date. **Plan My Week** lets you choose days and set a separate time limit for each session.
 - The planner uses saved goals, equipment and recent training, and can reuse the schedule from the last approved weekly plan.
 - Review the proposal before saving it to Calendar. Generation can run offline with cached data.
+- Preview and approve a new date for a missed workout while retaining the original plan and completed history.
+- An optional readiness check can lighten today's workout. A manual deload reduces volume and suggested load for a session or week.
+- Optional supersets pair compatible bodyweight exercises. The logger starts the rest timer after both working sets.
 - Optional ChatGPT and Gemini prompt export and JSON import can suggest exercise variations for review.
 
 ![LevelRep Phase 2A.1 mobile UI showcase](https://raw.githubusercontent.com/Baitermin/LevelRep-Showcase/Master/assets/phase-2a-exercise-media.svg)
@@ -132,7 +135,7 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **319 automated tests passing through the first Smart Planner beta milestone**
+- **325 automated tests passing through Phase 3 Smart Planner**
 
 ---
 
@@ -206,7 +209,7 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2B** | Workout template builder | ✅ Complete |
 | **2C** | Active workout logger | Implemented · device QA pending |
 | **2D** | History, PRs & progression | Implemented · device QA pending |
-| **3** | Smart Planner & optional AI-assisted variations | Beta increment · device QA pending |
+| **3** | Smart Planner, missed-workout moves, readiness, deload, supersets & optional AI-assisted variations | Implemented · device QA pending |
 | **4** | XP, levels, achievements & streaks | ⬜ Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
@@ -307,7 +310,7 @@ Phase 2A.2 ████████████████████  COMPLET
 Phase 2B   ████████████████████  COMPLETE
 Phase 2C   IMPLEMENTED · DEVICE QA PENDING
 Phase 2D   IMPLEMENTED · DEVICE QA PENDING
-Phase 3    SMART PLANNER BETA · DEVICE QA PENDING
+Phase 3    IMPLEMENTED · DEVICE QA PENDING
 Phase 4  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED
