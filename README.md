@@ -11,7 +11,7 @@
 A mobile-first Progressive Web App being built around **adaptive training, measurable progression, motivation and social competition**.
 
 ![Repository](https://img.shields.io/badge/Source-Private-6e7681?style=flat-square&logo=github)
-![Status](https://img.shields.io/badge/Phase_2D-Implemented-2f81f7?style=flat-square)
+![Status](https://img.shields.io/badge/Phase_3-Smart_Planner_Beta-2f81f7?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Mobile_First-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 ![Web](https://img.shields.io/badge/Android_%26_iOS-Installable-2f81f7?style=flat-square)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -35,7 +35,12 @@ The full production repository is private while the app is actively developed. T
 
 ---
 
-## Current Build — Phase 2D
+## Current Build — Phase 3 Smart Planner
+
+- **Train Today** uses the current date. **Plan My Week** lets you choose days and set a separate time limit for each session.
+- The planner uses saved goals, equipment and recent training, and can reuse the schedule from the last approved weekly plan.
+- Review the proposal before saving it to Calendar. Generation can run offline with cached data.
+- Optional ChatGPT and Gemini prompt export and JSON import can suggest exercise variations for review.
 
 ![LevelRep Phase 2A.1 mobile UI showcase](https://raw.githubusercontent.com/Baitermin/LevelRep-Showcase/Master/assets/phase-2a-exercise-media.svg)
 
@@ -127,7 +132,7 @@ The full production repository is private while the app is actively developed. T
 - Installable app shell, service worker and explicit update prompt
 - IndexedDB profile cache, onboarding persistence and mutation-outbox foundation
 - Automated CI checks
-- **312 automated tests passing through the Phase 2D progress milestone**
+- **319 automated tests passing through the first Smart Planner beta milestone**
 
 ---
 
@@ -201,7 +206,7 @@ The intent is to reward meaningful training and consistency rather than simple a
 | **2B** | Workout template builder | ✅ Complete |
 | **2C** | Active workout logger | Implemented · device QA pending |
 | **2D** | History, PRs & progression | Implemented · device QA pending |
-| **3** | Adaptive training engine & AI provider layer | ⬜ Planned |
+| **3** | Smart Planner & optional AI-assisted variations | Beta increment · device QA pending |
 | **4** | XP, levels, achievements & streaks | ⬜ Planned |
 | **5** | Friends, challenges & leaderboards | ⬜ Planned |
 | **6** | Notifications, resilience polish & public release preparation | ⬜ Planned |
@@ -302,7 +307,7 @@ Phase 2A.2 ████████████████████  COMPLET
 Phase 2B   ████████████████████  COMPLETE
 Phase 2C   IMPLEMENTED · DEVICE QA PENDING
 Phase 2D   IMPLEMENTED · DEVICE QA PENDING
-Phase 3  ░░░░░░░░░░░░░░░░░░░░  PLANNED
+Phase 3    SMART PLANNER BETA · DEVICE QA PENDING
 Phase 4  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 5  ░░░░░░░░░░░░░░░░░░░░  PLANNED
 Phase 6  ░░░░░░░░░░░░░░░░░░░░  PLANNED

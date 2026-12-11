@@ -9,7 +9,7 @@
   <rect width="1600" height="650" fill="url(#bg)"/>
   <circle cx="355" cy="320" r="300" fill="url(#g)"/>
   <text x="800" y="76" text-anchor="middle" fill="#f5f8ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="34" font-weight="800">Project Roadmap</text>
-  <text x="800" y="112" text-anchor="middle" fill="#7893ba" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Workout history, personal records and progression available</text>
+  <text x="800" y="112" text-anchor="middle" fill="#7893ba" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">Smart Planner beta · Adaptive training improvements upcoming</text>
   <line x1="160" y1="303" x2="1440" y2="303" stroke="#345a8e" stroke-width="3"/>
   <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
     <!-- 1 -->
